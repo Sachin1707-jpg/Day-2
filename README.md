@@ -1,4 +1,5 @@
-# Day 2
+# Day 2 Bluestock finteck
+
 ##Technologies Used
 LibraryPurposepandasData loading, cleaning, transformationnumpyNumeric operations, IQR outlier detectionmatplotlibEDA visualisations
 
